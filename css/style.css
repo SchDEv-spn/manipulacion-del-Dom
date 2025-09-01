@@ -20,6 +20,9 @@ h2{
     border-color: #0e6a0ff5;
 
 }
+.caja.active{
+    border-radius: 100px;
+}
 .caja-destacada{
     border-color: rgb(8, 25, 21);
     background-color: #d1e7dd;
