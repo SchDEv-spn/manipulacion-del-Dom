@@ -12,7 +12,8 @@ const estiloClase = document.querySelector('#titulo-2')
 
 estiloClase.textContent = "manipulacion de estilos ccss y clases"
 
-//cambiar contenidos a elemnetos multiples
+
+
  const cajita = document.querySelectorAll('.caja-contenidos')
 
  cajita.forEach((cajita, index)=>{
